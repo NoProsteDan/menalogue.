@@ -1,0 +1,24 @@
+---
+title: "Article title"
+description: "A one-sentence summary."
+author: "Your name"
+date: YYYY-MM-DD
+categories: [Syria, Governance]
+bibliography: references.bib
+link-citations: true
+toc: true
+draft: true
+---
+
+## Introduction
+
+## Research question and approach
+
+## Analysis
+
+## Conclusion
+
+## References
+
+::: {#refs}
+:::

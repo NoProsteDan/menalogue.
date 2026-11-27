@@ -1,0 +1,18 @@
+---
+title: "About"
+toc: false
+---
+
+## The project
+
+menalogue. is an independent personal publishing project focused on the politics, governance and societies of the Middle East and North Africa. Its name combines MENA with dialogue.
+
+## Editorial approach
+
+The project aims to distinguish documented facts from interpretation, cite sources, acknowledge uncertainty and correct substantive errors transparently.
+
+## Independence
+
+Views expressed are those of the author and do not necessarily represent any affiliated institution. Publications on this website are not peer-reviewed unless explicitly identified as such.
+
+<!-- Add your public biography, ORCID and contact details here. -->

@@ -1,0 +1,12 @@
+---
+title: "Research"
+toc: false
+---
+
+This section will host working papers and longer-form research, with transparent methods and references.
+
+## Research themes
+
+Political transitions, authoritarianism, political elites, state-building, civil society and international relations.
+
+Research outputs will be added when ready for public release.

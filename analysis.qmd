@@ -1,0 +1,12 @@
+---
+title: "Analysis"
+toc: false
+listing:
+  contents: posts
+  type: default
+  sort: "date desc"
+  categories: true
+  fields: [title, description, date, categories]
+---
+
+Research-led perspectives on political and societal developments across the Middle East and North Africa.

@@ -1,0 +1,60 @@
+---
+title: "Home"
+title-block-style: none
+toc: false
+page-layout: full
+listing:
+  id: latest
+  contents: posts
+  type: default
+  sort: "date desc"
+  categories: false
+  fields: [title, description, date, categories]
+---
+
+::: {.masthead}
+::: {.eyebrow}
+INDEPENDENT RESEARCH & ANALYSIS
+:::
+
+::: {.wordmark}
+menalogue.
+:::
+
+::: {.tagline}
+Politics. Power. People.
+:::
+
+Independent perspectives on the Middle East and North Africa.
+:::
+
+::: {.section-intro}
+## Understanding a region in transformation
+
+Research-led analysis of political institutions, power, governance and society across the Middle East and North Africa.
+:::
+
+::: {.topic-grid}
+::: {.topic-card}
+**Politics & Governance**
+
+Institutions, regimes and political transitions.
+:::
+
+::: {.topic-card}
+**Regional Affairs**
+
+Foreign policy and regional dynamics.
+:::
+
+::: {.topic-card}
+**Society**
+
+Civil society, political participation and social change.
+:::
+:::
+
+## Latest publications
+
+::: {#latest}
+:::

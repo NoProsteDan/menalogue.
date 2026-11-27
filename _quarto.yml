@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - assets/favicon.svg
+
+website:
+  title: "menalogue."
+  description: "Independent research and analysis of the Middle East and North Africa."
+  favicon: assets/favicon.svg
+  search: true
+  navbar:
+    background: "#18352E"
+    foreground: "#F5F2E9"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: analysis.qmd
+        text: Analysis
+      - href: research.qmd
+        text: Research
+      - href: data.qmd
+        text: Data & Maps
+      - href: about.qmd
+        text: About
+  page-footer:
+    background: "#18352E"
+    foreground: "#D5C7A6"
+    left: "© menalogue."
+    right: "Politics. Power. People."
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    linkcolor: "#476958"
+
+lang: en

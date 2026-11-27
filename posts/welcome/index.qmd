@@ -1,0 +1,13 @@
+---
+title: "Introducing menalogue."
+description: "An independent publishing project on the politics and societies of the Middle East and North Africa."
+date: 2026-11-26
+categories: [Editorial]
+toc: false
+---
+
+menalogue. is designed as a space for research-led analysis of the Middle East and North Africa, with an emphasis on political institutions, governance and societal change.
+
+The project will bring together analytical articles, research notes and original visualisations. Its approach is to place contemporary developments in historical and institutional context, with clear sources and attention to uncertainty.
+
+<!-- Review this introductory text, add the author and replace the example date with the actual publication date before launch. -->
